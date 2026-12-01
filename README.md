@@ -97,16 +97,17 @@
 
 ## 🔥 GitHub Contribution Streak
 
-
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=pavi-2436&bg_color=1a1020&color=F8BBD0&line=EF93C4&point=FF69B4&area=true&hide_border=true"/>
+  <img src="https://streak-stats.demolab.com?user=pavi-2436&theme=omni&ring=EF93C4&fire=FF69B4&currStreakLabel=EF93C4&border=F8BBD0"/>
 </p>
 
 ## 📈 Contribution Activity
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=pavi-2436&bg_color=1a1020&color=F8BBD0&line=EF93C4&point=FF69B4&area=true&hide_border=true"/>
+  <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=pavi-2436&bg_color=1a1020&color=F8BBD0&line=EF93C4&point=FF69B4&area=true&hide_border=true"/>
 </p>
+
+
 
 ---
 
