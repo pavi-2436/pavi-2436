@@ -55,7 +55,7 @@
 
 **My Philosophy**
 
-"I like data best when it ends in a decision someone can act on."
+"Behind every dataset is a story. Behind every insight is a possibility."
 
 </td>
 <td width="35%" align="center">
