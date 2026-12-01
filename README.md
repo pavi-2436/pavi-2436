@@ -158,12 +158,13 @@
 
 ### 🔗 Public GitHub Repositories
 
+
 <p align="center">
   <a href="https://github.com/pavi-2436/DATA-SCIENCE-project">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=pavi-2436&repo=DATA-SCIENCE-project&theme=omni&border_color=F8BBD0"/>
+    <img src="https://opengraph.githubassets.com/1/pavi-2436/DATA-SCIENCE-project" width="48%" />
   </a>
   <a href="https://github.com/pavi-2436/Simple-ChatBot-Using-NLP">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=pavi-2436&repo=Simple-ChatBot-Using-NLP&theme=omni&border_color=F8BBD0"/>
+    <img src="https://opengraph.githubassets.com/1/pavi-2436/Simple-ChatBot-Using-NLP" width="48%" />
   </a>
 </p>
 
